@@ -1,0 +1,88 @@
+TITLE: \Songs\Untitled 1 - 1ï€¢9ï€¢24, 12.25 AM\Untitled 1 - 1ï€¢9ï€¢24, 12.25 AM.m4a':
+DATE: 09-01-2024 05:25:57.000000 AM
+ENCODER: com.apple.VoiceMemos (iPhone Version 16.5.1 (c) (Build 20F770750d))
+SOURCE: Untitled 1 - 1924, 12.25 AM.wav
+FILE_SIZE: 29.3 MB
+DURATION: 02:54.06
+SAMPLE_RATE: 44100 Hz
+BIT_DEPTH: 16 bit
+BIT_RATE: 1411 kbps
+CHANNELS: 2
+FORMAT: wav
+COMPRESSION_FORMAT: pcm_s16le
+BPM(±10): 134.81597408700324
+LUFS: -27.04 LUFS
+DYNAMIC_RANGE: 84.27 dB (Very High)
+ONSET_COUNT: 329 (first at 0.08 sec)
+TRANSIENT_RATE: 1.89 transients/sec
+AMP_ENVELOPE: mean=0.020, max=0.498, rms=0.031
+GLOBAL_KEY: C major (confidence: 0.249)
+MOOD: ballad (0.80), calm (0.78), children (0.59), drama (0.58), emotional (0.56), hopeful (0.60), love (0.76), meditative (0.76), melancholic (0.61), nature (0.74), relaxing (0.84), romantic (0.54), sad (0.65), soft (0.91), travel (0.55)
+EMOTION: Tenderness (0.545), Power (0.532), Calmness (0.524), Tension (0.518), Sadness (0.514), Nostalgia (0.500), Solemnity (0.478), Amazement (0.457), Joyful (0.457)
+VALENCE: 4.0364
+E_INTENSITY: 2.9833
+LAST_MOD: 21-06-2025 04:06:32.000000 AM
+FOLDER_PATH: E:\Songs\Untitled 1 - 1924, 12.25 AM
+SONG_PATH: E:\Songs\Untitled 1 - 1924, 12.25 AM\Untitled 1 - 1924, 12.25 AM.wav
+----------------------------------------
+| AUDIO SIMILARITY - MERT (Acoustic Music Understanding Model) |
+ 1. ears of sand - 21224, 10.06 PM (Score: 0.9838)
+ 2. --------------- (Score: 0.9831)
+ 3. Scarlet Eyes (Score: 0.9826)
+----------------------------------------
+| AUDIO SIMILARITY - OPENL3 (Look, Listen and Learn) |
+ 1. dewey blu - 2224, 12.20 PM (Score: 0.9975)
+ 2. dewey blu - 2324, 6.08 PM (Score: 0.9965)
+ 3. Untitled 1 - 12924, 3.21 PM (Score: 0.9965)
+----------------------------------------
+| AUDIO SIMILARITY - CLAP (Contrastive Language-Audio Pretraining) |
+ 1. old jackets - 12524, 3.19 PM (Score: 0.8893)
+ 2. name this - 12024, 11.54 PM (Score: 0.8715)
+ 3. Cursed Rider 2 (Score: 0.8670)
+----------------------------------------
+| AUDIO SIMILARITY - MERGED VECTORS |
+ 1. underneath - 121523, 3.10 PM 2 (Score: 0.9453)
+ 2. Cursed Rider 2 (Score: 0.9450)
+ 3. old jackets - 12524, 3.19 PM (Score: 0.9439)
+ 4. old jackets - 12224, 4.14 PM (Score: 0.9388)
+ 5. name this - 12024, 11.54 PM (Score: 0.9372)
+ 6. fifty nine - 5724, 11.17 PM (Score: 0.9368)
+ 7. Game of Life demo (Score: 0.9328)
+ 8. tread lightly - 21824, 8.12 PM (Score: 0.9315)
+ 9. wish i had wings - 41924, 4.28 PM (Score: 0.9187)
+ 10. dewey blu - 2324, 6.08 PM (Score: 0.9093)
+----------------------------------------
+MUSIC NN TAGGING
+guitar: 0.395
+slow: 0.329
+male vocal: 0.308
+quiet: 0.269
+piano: 0.170
+vocals: 0.164
+soft: 0.164
+classical: 0.128
+strings: 0.073
+drums: 0.066
+solo: 0.058
+singing: 0.056
+opera: 0.040
+no vocal: 0.038
+no vocals: 0.037
+----------------------------------------
+YAMNET TAGGING
+Silence: 0.049
+Guitar: 0.035
+Plucked string instrument: 0.033
+----------------------------------------
+SSMTT
+acoustic: 0.228
+indie: 0.144
+folk: 0.126
+rock: 0.096
+mellow: 0.057
+jazz: 0.054
+alternative: 0.045
+country: 0.040
+blues: 0.035
+indie rock: 0.033
+----------------------------------------
